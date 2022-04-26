@@ -1,50 +1,50 @@
-## Step 1: Install Fabric:
-https://fabricmc.net/use/installer/
+## Step 1: Install Fabric:  
+https://fabricmc.net/use/installer/  
 
-## Step 2: Install required mods in mods folder:
-[Entity Texture Features](https://github.com/Traben-0/Entity_Texture_Features/suites/6201762466/artifacts/218762782) required for custom entity textures
-*update ETF to v2.6.1 when released*
-[Custom Entity Models](https://modrinth.com/mod/cem/versions) required for villager models
-[CIT \(Custom Item Textures\) Resewn](https://modrinth.com/mod/cit-resewn/versions) required for custom item textures
-[Animatica](https://modrinth.com/mod/animatica/versions) woo animated textures
-[Fabric API](https://modrinth.com/mod/fabric-api/versions) required as a dependency
-[Mod Menu](https://modrinth.com/mod/modmenu/versions) required as a dependency
-[Cloth Config](https://www.curseforge.com/minecraft/mc-mods/cloth-config) required as a dependency
+## Step 2: Install required mods in mods folder:  
+[Entity Texture Features](https://github.com/Traben-0/Entity_Texture_Features/suites/6201762466/artifacts/218762782) required for custom entity textures  
+*update ETF to v2.6.1 when released*  
+[Custom Entity Models](https://modrinth.com/mod/cem/versions) required for villager models  
+[CIT \(Custom Item Textures\) Resewn](https://modrinth.com/mod/cit-resewn/versions) required for custom item textures  
+[Animatica](https://modrinth.com/mod/animatica/versions) woo animated textures  
+[Fabric API](https://modrinth.com/mod/fabric-api/versions) required as a dependency  
+[Mod Menu](https://modrinth.com/mod/modmenu/versions) required as a dependency  
+[Cloth Config](https://www.curseforge.com/minecraft/mc-mods/cloth-config) required as a dependency  
+  
+## Step 2.1: Install performance mods  
+For all of the performance mods, look at this modpack  
+https://github.com/Fabulously-Optimized/fabulously-optimized  
+  
+[Sodium](https://modrinth.com/mod/sodium/versions) performance go nyoom  
+[Sodium Extras](https://modrinth.com/mod/sodium-extra/versions) extra options  
+[Iris Shaders](https://modrinth.com/mod/iris/versions) shaders go nyoom  
+[Complementary Shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders) best shaders in my opinion  
+[Indium](https://modrinth.com/mod/indium/versions) dependency for other rendering mods  
+[Starlight](https://modrinth.com/mod/starlight/versions) lighting engine go nyoom  
+[LazyDFU](https://modrinth.com/mod/lazydfu/versions) speedup Minecraft startup  
+[FerriteCore](https://modrinth.com/mod/ferrite-core/versions) memory optimizations  
+[Krypton](https://modrinth.com/mod/krypton/versions) network optimizations  
+[Enhanced Block Entities](https://modrinth.com/mod/ebe/versions) block entity optimizations \(may make sign text invisible if you instantly teleported\)  
+[Cull Leaves](https://modrinth.com/mod/cull-leaves/versions) why are leaves so laggy why Minecraft why  
+[Entity Culling](https://github.com/tr7zw/EntityCulling/releases/tag/1.5.0-1.18) yeet entities too far away from you  
+[Debugify](https://modrinth.com/mod/debugify/versions) fixes many annoying Minecraft bugs  
+[Particle Blocker](https://modrinth.com/mod/particles/versions) I do not see particles  
+  
+## Step 2.2: Install QOL mods  
+[PurpurClient](https://modrinth.com/mod/purpurclient/versions) definitely not a hacked client  
+[ToroHealth](https://www.curseforge.com/minecraft/mc-mods/torohealth-damage-indicators) display health indicators  
 
-## Step 2.1: Install performance mods
-For all of the performance mods, look at this modpack
-https://github.com/Fabulously-Optimized/fabulously-optimized
+## Step 3: Install the Resource Pack  
+[Download Here](https://github.com/U5B/MonumentaRP-NoOptiFine/releases)  
 
-[Sodium](https://modrinth.com/mod/sodium/versions) performance go nyoom
-[Sodium Extras](https://modrinth.com/mod/sodium-extra/versions) extra options
-[Iris Shaders](https://modrinth.com/mod/iris/versions) shaders go nyoom
-[Complementary Shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders) best shaders in my opinion
-[Indium](https://modrinth.com/mod/indium/versions) dependency for other rendering mods
-[Starlight](https://modrinth.com/mod/starlight/versions) lighting engine go nyoom
-[LazyDFU](https://modrinth.com/mod/lazydfu/versions) speedup Minecraft startup
-[FerriteCore](https://modrinth.com/mod/ferrite-core/versions) memory optimizations
-[Krypton](https://modrinth.com/mod/krypton/versions) network optimizations
-[Enhanced Block Entities](https://modrinth.com/mod/ebe/versions) block entity optimizations \(may make sign text invisible if you instantly teleported\)
-[Cull Leaves](https://modrinth.com/mod/cull-leaves/versions) why are leaves so laggy why Minecraft why
-[Entity Culling](https://github.com/tr7zw/EntityCulling/releases/tag/1.5.0-1.18) yeet entities too far away from you
-[Debugify](https://modrinth.com/mod/debugify/versions) fixes many annoying Minecraft bugs
-[Particle Blocker](https://modrinth.com/mod/particles/versions) I do not see particles
-
-## Step 2.2: Install QOL mods
-[PurpurClient](https://modrinth.com/mod/purpurclient/versions) definitely not a hacked client
-[ToroHealth](https://www.curseforge.com/minecraft/mc-mods/torohealth-damage-indicators) display health indicators
-
-## Step 3: Install the Resource Pack
-[Download Here](https://github.com/U5B/MonumentaRP-NoOptiFine/releases)
-
-## Step 4: Configure Mods
+## Step 4: Configure Mods  
 `Allow non \[a-z0-9/._-\] characters in texture paths` and `Allow broken paths in resourcepacks` should be set to true in ETF and CIT Resewn
 ![e](https://g.usbwire.net/i/🧱usb-312..png)
 ![e](https://g.usbwire.net/i/🚝usb-313..png)
-If you are lagging: set CIT Resewn to check `Cache` less and ETF to check entity properties less
+If you are lagging: set CIT Resewn to check `Cache` less and ETF to check entity properties less  
 
-## Step 5: Profit!
-The resource pack should work properly if everything is installed right...
-If there are any issues, make an issue in this GitHub repo.
-![image](https://user-images.githubusercontent.com/56985400/164994113-3059e4b2-c1c7-4f68-be20-eff3410c9df3.png)
-*\(I use other mods don't worry about it\)*
+## Step 5: Profit!  
+The resource pack should work properly if everything is installed right...  
+If there are any issues, make an issue in this GitHub repo.  
+![image](https://user-images.githubusercontent.com/56985400/164994113-3059e4b2-c1c7-4f68-be20-eff3410c9df3.png)  
+*\(I use other mods don't worry about it\)*  
