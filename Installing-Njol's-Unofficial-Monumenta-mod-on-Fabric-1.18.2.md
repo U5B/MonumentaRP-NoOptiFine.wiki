@@ -14,7 +14,7 @@ https://www.curseforge.com/minecraft/mc-mods/unofficial-monumenta-mod/download/3
 ![https://g.usbwire.net/i/2022_04-24_11.17.png](https://g.usbwire.net/i/2022_04-24_11.17.png)  
 
 #### Step 3: Open fabric.mod.json (either by double clicking it or right clicking and selecting open)  
-![https://g.usbwire.net/i/2022_04-24_11.17.png](https://g.usbwire.net/i/2022_04-24_11.17.png)  
+![https://g.usbwire.net/i/📡usb-319..png](https://g.usbwire.net/i/📡usb-319..png)  
 
 #### Step 4: Replace the line "minecraft": "~1.17.1" with "minecraft": "~1.18.2"  
 ![https://g.usbwire.net/i/🙈usb-307..png](https://g.usbwire.net/i/%F0%9F%99%88usb-307..png)  
