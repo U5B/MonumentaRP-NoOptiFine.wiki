@@ -1,4 +1,4 @@
-## Step 1: Install Fabric:  
+## Step 1: Install Fabric 1.18.2:  
 https://fabricmc.net/use/installer/  
 
 ## Step 2: Install required mods in mods folder:  
