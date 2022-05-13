@@ -1,3 +1,8 @@
+# MOD HAS BEEN UPDATED TO 1.18.2
+### Download 1.18.2 version here
+https://www.curseforge.com/minecraft/mc-mods/unofficial-monumenta-mod/
+
+
 *Taken from Discord*  
 
 How to get unofficial Monumenta mod to work on Fabric 1.18.2  
