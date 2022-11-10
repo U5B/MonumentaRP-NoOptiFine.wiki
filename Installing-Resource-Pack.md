@@ -36,6 +36,9 @@ https://docs.google.com/document/d/1uLzJnv_9EGsgrPz3B1n1g6ztAHrW229AqLu3lti8SBA
 [Particle Blocker](https://modrinth.com/mod/particles/versions) I do not see particles  
   
 ## Step 2.2: Install QOL mods  
+[UnofficialMonumentaMod 1.18.2](https://www.curseforge.com/minecraft/mc-mods/unofficial-monumenta-mod/files)  
+[UnofficialMonumentaMod \(Vladomeme's 1.19.2 fix\)](https://github.com/Vladomeme/UnofficialMonumentaMod/releases)  
+
 [PurpurClient](https://modrinth.com/mod/purpurclient/versions) definitely not a hacked client  
 [ToroHealth](https://www.curseforge.com/minecraft/mc-mods/torohealth-damage-indicators) display health indicators  
 
@@ -43,8 +46,6 @@ https://docs.google.com/document/d/1uLzJnv_9EGsgrPz3B1n1g6ztAHrW229AqLu3lti8SBA
 [Download Here](https://github.com/U5B/MonumentaRP-NoOptiFine/releases)  
 
 ## Step 4: Configure Mods  
-`Allow non \[a-z0-9/._-\] characters in texture paths` and `Allow broken paths in resourcepacks` should be set to true in ETF and CIT Resewn
-![e](https://g.usbwire.net/i/🧱usb-312..png)
 ![e](https://g.usbwire.net/i/🚝usb-313..png)
 If you are lagging: set CIT Resewn to check `Cache` less and ETF to check entity properties less  
 
