@@ -16,7 +16,7 @@ You can use [this version](https://cdn.discordapp.com/attachments/48186612747180
 For all of the performance mods, look at this modpack:  
 https://github.com/Fabulously-Optimized/fabulously-optimized  
   
-A community maintained modpack can be found here:  
+A community maintained Monumenta modpack can be found here:  
 https://docs.google.com/document/d/1uLzJnv_9EGsgrPz3B1n1g6ztAHrW229AqLu3lti8SBA  
   
 [Sodium](https://modrinth.com/mod/sodium/versions) performance go nyoom  
