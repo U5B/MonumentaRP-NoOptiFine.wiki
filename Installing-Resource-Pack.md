@@ -6,6 +6,7 @@ https://fabricmc.net/use/installer/
 *update ETF to v2.6.1 when released*  
 [Custom Entity Models](https://modrinth.com/mod/cem/versions) required for villager models  
 [CIT \(Custom Item Textures\) Resewn](https://modrinth.com/mod/cit-resewn/versions) required for custom item textures  
+You can use [this version](https://cdn.discordapp.com/attachments/481866127471804427/1015931984222105630/CITResewn-0.9.11.18.2.jar) for trident texture fixes
 [Animatica](https://modrinth.com/mod/animatica/versions) woo animated textures  
 [Fabric API](https://modrinth.com/mod/fabric-api/versions) required as a dependency  
 [Mod Menu](https://modrinth.com/mod/modmenu/versions) required as a dependency  
