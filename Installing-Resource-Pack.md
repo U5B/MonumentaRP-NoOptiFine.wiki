@@ -36,8 +36,8 @@ https://docs.google.com/document/d/1uLzJnv_9EGsgrPz3B1n1g6ztAHrW229AqLu3lti8SBA
 [Particle Blocker](https://modrinth.com/mod/particles/versions) I do not see particles  
   
 ## Step 2.2: Install QOL mods  
-[UnofficialMonumentaMod 1.18.2](https://www.curseforge.com/minecraft/mc-mods/unofficial-monumenta-mod/files)  
-[UnofficialMonumentaMod \(Vladomeme's 1.19.2 fix\)](https://github.com/Vladomeme/UnofficialMonumentaMod/releases)  
+[UnofficialMonumentaMod 1.18.2](https://www.curseforge.com/minecraft/mc-mods/unofficial-monumenta-mod/files) official version  
+[UnofficialMonumentaMod \(Vladomeme's 1.19.2 fix\)](https://github.com/Vladomeme/UnofficialMonumentaMod/releases)  1.19.2 hacky fix version
 
 [PurpurClient](https://modrinth.com/mod/purpurclient/versions) definitely not a hacked client  
 [ToroHealth](https://www.curseforge.com/minecraft/mc-mods/torohealth-damage-indicators) display health indicators  
