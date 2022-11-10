@@ -8,6 +8,7 @@ https://fabricmc.net/use/installer/
 [CIT \(Custom Item Textures\) Resewn](https://modrinth.com/mod/cit-resewn/versions) required for custom item textures  
 You can use [this version](https://cdn.discordapp.com/attachments/481866127471804427/1015931984222105630/CITResewn-0.9.11.18.2.jar) for trident texture fixes  
 [Animatica](https://modrinth.com/mod/animatica/versions) woo animated textures  
+[OptiGUI](https://modrinth.com/mod/optigui/versions) optifine guis \(does monumenta even modify them?\)
 [Fabric API](https://modrinth.com/mod/fabric-api/versions) required as a dependency  
 [Mod Menu](https://modrinth.com/mod/modmenu/versions) required as a dependency  
 [Cloth Config](https://www.curseforge.com/minecraft/mc-mods/cloth-config) required as a dependency  
