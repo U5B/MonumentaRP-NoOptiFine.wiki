@@ -2,8 +2,7 @@
 https://fabricmc.net/use/installer/  
 
 ## Step 2: Install required mods in mods folder:  
-[Entity Texture Features](https://github.com/Traben-0/Entity_Texture_Features/suites/6201762466/artifacts/218762782) required for custom entity textures  
-*update ETF to v2.6.1 when released*  
+[Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures/versions) required for custom entity textures  
 [Custom Entity Models](https://modrinth.com/mod/cem/versions) required for villager models  
 [CIT \(Custom Item Textures\) Resewn](https://modrinth.com/mod/cit-resewn/versions) required for custom item textures  
 You can use [this version](https://cdn.discordapp.com/attachments/481866127471804427/1015931984222105630/CITResewn-0.9.11.18.2.jar) for trident texture fixes  
