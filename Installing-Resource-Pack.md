@@ -1,54 +1,36 @@
-## Step 1: Install Fabric 1.18.2:  
-https://fabricmc.net/use/installer/  
+## Step 1: Install Fabric:  
+https://fabricmc.net/use/installer/   
 
-## Step 2: Install required mods in mods folder:  
-[Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures/versions) required for custom entity textures  
-[Custom Entity Models](https://modrinth.com/mod/cem/versions) required for villager models  
-[CIT \(Custom Item Textures\) Resewn](https://modrinth.com/mod/cit-resewn/versions) required for custom item textures  
-You can use [this version](https://cdn.discordapp.com/attachments/481866127471804427/1015931984222105630/CITResewn-0.9.11.18.2.jar) for trident texture fixes  
-[Animatica](https://modrinth.com/mod/animatica/versions) woo animated textures  
-[OptiGUI](https://modrinth.com/mod/optigui/versions) optifine guis \(does monumenta even modify them?\)
-[Fabric API](https://modrinth.com/mod/fabric-api/versions) required as a dependency  
-[Mod Menu](https://modrinth.com/mod/modmenu/versions) required as a dependency  
-[Cloth Config](https://www.curseforge.com/minecraft/mc-mods/cloth-config) required as a dependency  
+## Step 2: Install required mods in mods folder:
+If you don't want to bother with installing all mods individually, look at this modpack:  
+https://github.com/Fabulously-Optimized/fabulously-optimized 
   
-## Step 2.1: Install performance mods  
-For all of the performance mods, look at this modpack:  
-https://github.com/Fabulously-Optimized/fabulously-optimized  
+1. [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures/versions) required for custom entity textures  
+2. [Entity Model Features](https://modrinth.com/mod/entity-model-features)
+OR [Custom Entity Models](https://modrinth.com/mod/cem/versions) required for villager models  
+3. [CIT Resewn](https://modrinth.com/mod/cit-resewn/versions) required for custom item textures 
+4. [Continuity](https://modrinth.com/mod/continuity) for emissive hand-held items
+5. [Fabric API](https://modrinth.com/mod/fabric-api/versions) required as a dependency  
+6. [Mod Menu](https://modrinth.com/mod/modmenu/versions) required as a dependency  
+7. [Cloth Config](https://www.curseforge.com/minecraft/mc-mods/cloth-config) required as a dependency  
+8. [CompleteConfig](https://modrinth.com/mod/completeconfig) required to access the config if you're using Custom Entity Models
+  
+## Step 3: Install the Resource Pack  
+[Download Here](https://github.com/U5B/MonumentaRP-NoOptiFine/releases)  
+
+## Step 4: Install performance & QOL mods   
   
 A community maintained Monumenta modpack can be found here:  
 https://docs.google.com/document/d/1uLzJnv_9EGsgrPz3B1n1g6ztAHrW229AqLu3lti8SBA  
   
-[Sodium](https://modrinth.com/mod/sodium/versions) performance go nyoom  
-[Sodium Extras](https://modrinth.com/mod/sodium-extra/versions) extra options  
-[Iris Shaders](https://modrinth.com/mod/iris/versions) shaders go nyoom  
-[Complementary Shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders) best shaders in my opinion  
-[Indium](https://modrinth.com/mod/indium/versions) dependency for other rendering mods  
-[Starlight](https://modrinth.com/mod/starlight/versions) lighting engine go nyoom  
-[LazyDFU](https://modrinth.com/mod/lazydfu/versions) speedup Minecraft startup  
-[FerriteCore](https://modrinth.com/mod/ferrite-core/versions) memory optimizations  
-[Krypton](https://modrinth.com/mod/krypton/versions) network optimizations  
-[Enhanced Block Entities](https://modrinth.com/mod/ebe/versions) block entity optimizations \(may make sign text invisible if you instantly teleported\)  
-[Cull Leaves](https://modrinth.com/mod/cull-leaves/versions) why are leaves so laggy why Minecraft why  
-[Entity Culling](https://github.com/tr7zw/EntityCulling/releases/tag/1.5.0-1.18) yeet entities too far away from you  
-[Debugify](https://modrinth.com/mod/debugify/versions) fixes many annoying Minecraft bugs  
-[Particle Blocker](https://modrinth.com/mod/particles/versions) I do not see particles  
-  
-## Step 2.2: Install QOL mods  
-[UnofficialMonumentaMod 1.18.2](https://www.curseforge.com/minecraft/mc-mods/unofficial-monumenta-mod/files) official version  
-[UnofficialMonumentaMod \(Vladomeme's 1.19.2 fix\)](https://github.com/Vladomeme/UnofficialMonumentaMod/releases)  1.19.2 hacky fix version
+Special mention:
+[Unofficial Monumenta Mod](https://www.curseforge.com/minecraft/mc-mods/unofficial-monumenta-mod/files)
 
-[PurpurClient](https://modrinth.com/mod/purpurclient/versions) definitely not a hacked client  
-[ToroHealth](https://www.curseforge.com/minecraft/mc-mods/torohealth-damage-indicators) display health indicators  
-
-## Step 3: Install the Resource Pack  
-[Download Here](https://github.com/U5B/MonumentaRP-NoOptiFine/releases)  
-
-## Step 4: Configure Mods  
+## Step 5: Configure Mods  
 ![e](https://g.usbwire.net/i/🚝usb-313..png)
 If you are lagging: set CIT Resewn to check `Cache` less and ETF to check entity properties less  
 
-## Step 5: Profit!  
+## Step 6: Profit!  
 The resource pack should work properly if everything is installed right...  
 If there are any issues, make an issue in this GitHub repo.  
 ![image](https://user-images.githubusercontent.com/56985400/164994113-3059e4b2-c1c7-4f68-be20-eff3410c9df3.png)  
