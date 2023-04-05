@@ -26,7 +26,10 @@ https://docs.google.com/document/d/1uLzJnv_9EGsgrPz3B1n1g6ztAHrW229AqLu3lti8SBA
 Special mention:
 [Unofficial Monumenta Mod](https://www.curseforge.com/minecraft/mc-mods/unofficial-monumenta-mod/files)
 
-## Step 5: Configure Mods  
+## Step 5: Configure Mods
+![image](https://media.discordapp.net/attachments/814154263994302477/1093188612981538826/image.png)  
+If you're using Custom Entity Models, be sure to enable optifine/cem path in CEM config.  
+
 ![e](https://g.usbwire.net/i/🚝usb-313..png)
 If you are lagging: set CIT Resewn to check `Cache` less and ETF to check entity properties less  
 
